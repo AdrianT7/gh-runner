@@ -14,7 +14,7 @@ spec:
             secretName: docker-hub-cred
       containers:
         - name: kaniko
-          image: gcr.io/kaniko-project/executor:latest
+          image: ghcr.io/osscontainertools/kaniko:latest
           args: ["--dockerfile=Dockerfile",
             "--context=git://github.com/AdrianT7/gh-runner.git",
             "--destination=adriant7/gh-runner:latest",
